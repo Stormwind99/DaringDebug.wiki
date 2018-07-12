@@ -10,4 +10,8 @@ This display is useful for configuration of mods that need TileEntity registrati
 
 ## Screenshots
 
-![TileEntity on debug screen](https://github.com/Stormwind99/DaringDebug/raw/master/other/screenshots/debugscreen-tileentity.png)
+![TileEntity on debug screen](other/screenshots/debugscreen-tileentity.png)
+TileEntity on debug screen
+
+![oreDict tooltip](other/screenshots/tooltip-oredict.png)
+oreDict entries on advanced tooltip for an item
